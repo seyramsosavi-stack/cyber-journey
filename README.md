@@ -25,6 +25,7 @@ Every lab, script and lesson lands here the day I do it. No commit, no progress.
 - `scripts/`: Python security tools I've built
 - `labs/`: write-ups from TryHackMe, OverTheWire and other labs
 - `homelab/`: lab setup, network diagram, screenshots
+- `prompts/`: security prompts I use with AI, with before/after results
 
 ## Progress
 - [ ] OverTheWire Bandit 0–20
@@ -35,8 +36,16 @@ Every lab, script and lesson lands here the day I do it. No commit, no progress.
 - [ ] 3-VM homelab
 - [ ] Anthropic AI Fluency certificate
 
+## AI track (Claude Academy: "Become an AI-augmented security analyst")
+- [ ] Getting started with Claude Security
+- [ ] Claude 101
+- [ ] How to create a skill with Claude
+- [ ] Claude Platform 101
+- [ ] AI Fluency: Framework and foundations
+- [ ] First 3 security prompts in `prompts/` with before/after results
+
 ## Ethics
 All scanning and attacks run only against systems I own or platforms that explicitly allow it.
 
 ## Connect
-LinkedIn: [www.linkedin.com/in/damian-sosavi-3472203b9]
+[LinkedIn](https://www.linkedin.com/in/damian-sosavi-3472203b9)
