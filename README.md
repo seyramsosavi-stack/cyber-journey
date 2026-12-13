@@ -26,6 +26,7 @@ Every lab, script and lesson lands here the day I do it. No commit, no progress.
 - `labs/`: write-ups from TryHackMe, OverTheWire and other labs
 - `homelab/`: lab setup, network diagram, screenshots
 - `prompts/`: security prompts I use with AI, with before/after results
+- `job-simulations/`: write-ups from Forage virtual job simulations
 
 ## Progress
 - [ ] OverTheWire Bandit 0–20
@@ -35,6 +36,10 @@ Every lab, script and lesson lands here the day I do it. No commit, no progress.
 - [ ] Script 3: IP reputation checker (threat intel API)
 - [ ] 3-VM homelab
 - [ ] Anthropic AI Fluency certificate
+
+## Job simulations
+- [x] Mastercard – Cybersecurity (Security Awareness Analyst) → [write-up](job-simulations/mastercard-cybersecurity.md)
+- [x] AIG – Shields Up: Cybersecurity (Information Security Analyst) → [write-up](job-simulations/aig-shields-up.md)
 
 ## AI track (Claude Academy: "Become an AI-augmented security analyst")
 - [ ] Getting started with Claude Security
